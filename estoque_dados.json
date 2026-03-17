@@ -1,0 +1,17 @@
+[
+    {
+        "nome": "Arroz",
+        "quantidade": 10000,
+        "preco": 25.9
+    },
+    {
+        "nome": "macarrao",
+        "quantidade": 15000,
+        "preco": 6.9
+    },
+    {
+        "nome": "feijao",
+        "quantidade": 35000,
+        "preco": 8.9
+    }
+]
